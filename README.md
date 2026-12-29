@@ -1,0 +1,1 @@
+# Trechos: páginas legais
